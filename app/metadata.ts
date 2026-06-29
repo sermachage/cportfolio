@@ -3,33 +3,53 @@ import { Metadata } from "next";
 import { URL } from "url";
 
 const siteName = "Mike Machage";
-const siteDescription = "Mike Machage's portfolio containing his projects, blog posts, resume and contact information.";
+const siteDescription = "Mike Machage is a software engineer based in Nairobi,Kenya specializing in Go, Google Cloud, distributed systems, and modern full-stack web development.";
 const siteUrl = "https://mikemachage.vercel.app";
 
 export const metadata: Metadata = {
-    title: `${siteName} | Software Engineer`,
+    title: {
+        default: `${siteName} | Software Engineer | Go, Cloud & Distributed Systems`,
+        template: `%s | ${siteName}`,
+    },
     description: siteDescription,
-    authors: [{ name: "Mike Machage" }],
-    keywords: ["Mike Machage", "Top Software Engineers", "Top Software Engineers in Kenya", "Web Developers in Kenya", "Backend Developer", "Full Stack developer", "Software Engineer", "Javascript", "Next.js", "TypeScript", "Portfolio", "Kenya Developer", "Kenya Software Engineer", "Backend Engineer", "Cloud Engineer", "Distributed Systems Engineer", "Microservices Architect", "Google Cloud Engineer"],
+    applicationName: siteName,
+    authors: [{ name: siteName, url: siteUrl }],
+    creator: siteName,
+    publisher: siteName,
+    keywords: [
+        "Mike Machage",
+        "Mike Machage Kenya",
+        "Software Engineer Kenya",
+        "Go Developer Kenya",
+        "Google Cloud Engineer",
+        "Distributed Systems Engineer",
+        "Backend Developer Kenya",
+        "Full Stack Developer Kenya",
+        "Next.js Developer",
+        "TypeScript Developer",
+        "Portfolio",
+    ],
     openGraph: {
-        title: siteName,
+        title: `${siteName} | Software Engineer | Go, Cloud & Distributed Systems`,
         description: siteDescription,
         type: "website",
         url: siteUrl,
         siteName: siteName,
+        locale: "en_US",
         images: [
             {
                 url: `${siteUrl}/rportfolio.jpg`,
                 width: 1200,
                 height: 630,
-                alt: "Mike Machage | Software Engineer"
+                alt: `${siteName} | Software Engineer`
             }
         ]
     },
     twitter: {
         card: "summary_large_image",
         site: "@SerMachage",
-        title: siteName,
+        creator: "@SerMachage",
+        title: `${siteName} | Software Engineer`,
         description: siteDescription,
         images: [`${siteUrl}/rportfolio.jpg`]
     },
@@ -39,7 +59,14 @@ export const metadata: Metadata = {
     metadataBase: new URL(siteUrl),
     robots: {
         index: true,
-        follow: true
+        follow: true,
+        googleBot: {
+            index: true,
+            follow: true,
+            "max-video-preview": -1,
+            "max-image-preview": "large",
+            "max-snippet": -1,
+        },
     },
     manifest: "/site.webmanifest",
     icons: {
@@ -53,7 +80,7 @@ export const metadata: Metadata = {
         ]
     },
     other: {
-        "msapplication-TileColor": "#2b5797",
-        "theme-color": "#ffffff"
+        "msapplication-TileColor": "#0f172a",
+        "theme-color": "#0f172a"
     }
 };

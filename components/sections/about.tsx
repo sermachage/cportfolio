@@ -36,7 +36,7 @@ export default function About() {
         >
           <div className="space-y-5 text-base md:text-lg text-gray-400 leading-relaxed">
             <p>
-              A Software Engineer specializing in building scalable, cloud-native applications and distributed systems with{" "}
+              Mike Machage is a software engineer based in Kenya specializing in building scalable, cloud-native applications and distributed systems with{" "}
               <span className="text-green-400 font-medium">Go</span>. I design and build resilient backend services engineered for high performance and availability on the{" "}
               <span className="text-green-400 font-medium">Google Cloud Platform</span>.
             </p>
