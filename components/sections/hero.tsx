@@ -36,12 +36,15 @@ export default function Hero({ isVisible, skills, currentSkill }: HeroProps) {
               <h1 className="text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-light leading-[1.1] tracking-tight">
                 <span className="text-gray-600 dark:text-gray-400 block mb-2">Hi, {"I'm"}</span>
                 <span className="text-gray-900 dark:text-white font-semibold">Mike Machage</span>
+                <span className="block text-xl md:text-2xl lg:text-3xl mt-4 text-green-500 dark:text-green-400 font-semibold">
+                  Software Engineer | Go, Google Cloud & Distributed Systems
+                </span>
               </h1>
             </div>
 
             {/* Description */}
             <p className="text-base md:text-lg lg:text-xl text-gray-600 dark:text-gray-400 leading-relaxed max-w-2xl font-light">
-A Software Engineer specializing in cloud-native applications and distributed systems. Proven ability to design and build resilient, high-performance services on Google Cloud, demonstrated through projects including a scalable microservices platform on GKE and an event-driven data processing pipeline.
+              I’m Mike Machage, a software engineer based in Kenya building cloud-native backend systems, distributed services, and modern full-stack applications for ambitious teams and startups.
             </p>
 
             {/* Dynamic Role */}
